@@ -11,3 +11,4 @@ roo-cline-*.vsix
 
 # Local prompts and rules
 /local-prompts
+config.bat

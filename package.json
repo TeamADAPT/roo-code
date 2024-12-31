@@ -146,8 +146,8 @@
     }
   },
   "scripts": {
-    "build": "npm run build:webview && npm run vsix",
-    "build:webview": "cd webview-ui && npm run build",
+    "build": "node init && npm run build:webview && npm run vsix",
+    "build:webview": "node init && cd webview-ui && npm run build",
     "changeset": "changeset",
     "check-types": "tsc --noEmit",
     "compile": "npm run check-types && npm run lint && node esbuild.js",
@@ -156,7 +156,7 @@
     "lint": "eslint src --ext ts && npm run lint --prefix webview-ui",
     "package": "npm run build:webview && npm run check-types && npm run lint && node esbuild.js --production",
     "pretest": "npm run compile-tests && npm run compile && npm run lint",
-    "start:webview": "cd webview-ui && npm run start",
+    "start:webview": "node init && cd webview-ui && npm run start",
     "test": "jest && npm run test:webview",
     "test:webview": "cd webview-ui && npm run test",
     "prepare": "husky",

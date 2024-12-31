@@ -2,6 +2,8 @@ import os
 import re
 import subprocess
 
+import utils.transport
+import utils.session
 def run_git_command(command):
     result = subprocess.getoutput(command)
     print(f"Git Command: {command}")
