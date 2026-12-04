@@ -26,8 +26,6 @@ bin/
 docs/_site/
 
 # Dotenv
-.env
-.env.*
 !.env.*.sample
 
 # Logging
@@ -45,3 +43,4 @@ logs
 .qodo/
 .vercel
 .roo/mcp.json
+config.bat
