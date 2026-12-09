@@ -5,10 +5,10 @@
   "scripts": {
     "lint": "next lint --max-warnings 0",
     "check-types": "tsc -b",
-    "dev": "node init && scripts/check-services.sh && next dev",
+    "dev": "scripts/check-services.sh && next dev",
     "format": "prettier --write src",
-    "build": "node init && next build",
-    "start": "node init && next start",
+    "build": "next build",
+    "start": "next start",
     "clean": "rimraf .next .turbo"
   },
   "dependencies": {
